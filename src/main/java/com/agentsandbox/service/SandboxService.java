@@ -57,4 +57,10 @@ public class SandboxService {
 
         return output.toString();
     }
+
+    public void destroySandbox(String containerId) {
+        dockerClient.removeContainerCmd(containerId)
+                .withForce(true)
+                .exec();
+    }
 }
