@@ -1,5 +1,6 @@
-package com.agentsandbox.controller;
+package unit.com.agentsandbox.controller;
 
+import com.agentsandbox.controller.SandboxController;
 import com.agentsandbox.service.SandboxService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

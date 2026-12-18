@@ -31,3 +31,5 @@ spring:
 
 app:
   time-zone: UTC
+  jwt:
+    expiration: 3600

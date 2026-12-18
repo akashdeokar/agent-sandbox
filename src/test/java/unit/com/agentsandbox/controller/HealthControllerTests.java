@@ -1,5 +1,6 @@
-package com.agentsandbox.controller;
+package unit.com.agentsandbox.controller;
 
+import com.agentsandbox.controller.HealthController;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

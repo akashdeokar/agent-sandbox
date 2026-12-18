@@ -1,5 +1,6 @@
-package com.agentsandbox.docker;
+package unit.com.agentsandbox.docker;
 
+import com.agentsandbox.docker.DockerConfig;
 import com.github.dockerjava.api.DockerClient;
 import org.junit.jupiter.api.Test;
 

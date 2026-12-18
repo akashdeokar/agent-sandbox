@@ -21,6 +21,8 @@ public class AppUser extends BaseEntity {
     @Column(name = "name")
     private String name;
 
+    public AppUser() {}
+
     public AppUser(String googleId, String email, String name) {
         this.googleId = googleId;
         this.email = email;

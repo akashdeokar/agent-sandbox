@@ -1,7 +1,8 @@
-package com.agentsandbox.service;
+package unit.com.agentsandbox.service;
 
 import com.agentsandbox.entity.AppUser;
 import com.agentsandbox.repository.AppUserRepository;
+import com.agentsandbox.service.AppUserService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.ArgumentCaptor;
