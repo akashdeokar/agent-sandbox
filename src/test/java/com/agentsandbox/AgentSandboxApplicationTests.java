@@ -14,7 +14,11 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 @SpringBootTest(properties = {
         "spring.security.oauth2.client.registration.google.client-id=test-client-id",
-        "spring.security.oauth2.client.registration.google.client-secret=test-client-secret"
+        "spring.security.oauth2.client.registration.google.client-secret=test-client-secret",
+        "spring.datasource.url=jdbc:h2:mem:agentsandbox_test;DB_CLOSE_DELAY=-1",
+        "spring.datasource.username=sa",
+        "spring.datasource.password=",
+        "spring.flyway.enabled=false"
 })
 @AutoConfigureMockMvc
 class AgentSandboxApplicationTests {
